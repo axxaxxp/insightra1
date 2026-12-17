@@ -1,0 +1,7 @@
+entity_id,entity_name,country,region,currency,portfolio_archetype,market_maturity
+CH_RE,Reinsurance Entity Alpha AG,Switzerland,Europe,CHF,Resilient reinsurer,Mature
+UK_INS,UK Synthetic Insurance Ltd,United Kingdom,Europe,GBP,Claims-cost pressure,Mature
+DE_INS,Germany Synthetic Versicherung GmbH,Germany,Europe,EUR,Operational turnaround,Mature
+FR_INS,France Synthetic Assurance SA,France,Europe,EUR,Growth specialist,Growth
+US_RE,North America Reinsurance Inc,United States,North America,USD,Catastrophe exposed,Mature
+SG_RE,Asia Pacific Reinsurance Pte Ltd,Singapore,Asia Pacific,SGD,Emerging market expansion,Growth
